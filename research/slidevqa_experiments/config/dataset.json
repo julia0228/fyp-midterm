@@ -1,0 +1,314 @@
+{
+  "repo_id": "NTT-hil-insight/SlideVQA",
+  "revision": "e780ea258d734958befbfaed19fa059584642ca8",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 2461
+    },
+    {
+      "path": "LICENSE",
+      "size": 8726
+    },
+    {
+      "path": "README.md",
+      "size": 11620
+    },
+    {
+      "path": "data/test-00000-of-00012.parquet",
+      "size": 99745883
+    },
+    {
+      "path": "data/test-00001-of-00012.parquet",
+      "size": 103188042
+    },
+    {
+      "path": "data/test-00002-of-00012.parquet",
+      "size": 109984948
+    },
+    {
+      "path": "data/test-00003-of-00012.parquet",
+      "size": 110068100
+    },
+    {
+      "path": "data/test-00004-of-00012.parquet",
+      "size": 98343708
+    },
+    {
+      "path": "data/test-00005-of-00012.parquet",
+      "size": 111857605
+    },
+    {
+      "path": "data/test-00006-of-00012.parquet",
+      "size": 98091203
+    },
+    {
+      "path": "data/test-00007-of-00012.parquet",
+      "size": 90509062
+    },
+    {
+      "path": "data/test-00008-of-00012.parquet",
+      "size": 108305379
+    },
+    {
+      "path": "data/test-00009-of-00012.parquet",
+      "size": 61222079
+    },
+    {
+      "path": "data/test-00010-of-00012.parquet",
+      "size": 52798346
+    },
+    {
+      "path": "data/test-00011-of-00012.parquet",
+      "size": 349825244
+    },
+    {
+      "path": "data/train-00000-of-00053.parquet",
+      "size": 96342486
+    },
+    {
+      "path": "data/train-00001-of-00053.parquet",
+      "size": 81305235
+    },
+    {
+      "path": "data/train-00002-of-00053.parquet",
+      "size": 91352240
+    },
+    {
+      "path": "data/train-00003-of-00053.parquet",
+      "size": 117243094
+    },
+    {
+      "path": "data/train-00004-of-00053.parquet",
+      "size": 86726469
+    },
+    {
+      "path": "data/train-00005-of-00053.parquet",
+      "size": 111853362
+    },
+    {
+      "path": "data/train-00006-of-00053.parquet",
+      "size": 126953811
+    },
+    {
+      "path": "data/train-00007-of-00053.parquet",
+      "size": 110239999
+    },
+    {
+      "path": "data/train-00008-of-00053.parquet",
+      "size": 116549908
+    },
+    {
+      "path": "data/train-00009-of-00053.parquet",
+      "size": 117621691
+    },
+    {
+      "path": "data/train-00010-of-00053.parquet",
+      "size": 106667524
+    },
+    {
+      "path": "data/train-00011-of-00053.parquet",
+      "size": 109962972
+    },
+    {
+      "path": "data/train-00012-of-00053.parquet",
+      "size": 154038427
+    },
+    {
+      "path": "data/train-00013-of-00053.parquet",
+      "size": 113203658
+    },
+    {
+      "path": "data/train-00014-of-00053.parquet",
+      "size": 120120254
+    },
+    {
+      "path": "data/train-00015-of-00053.parquet",
+      "size": 147882549
+    },
+    {
+      "path": "data/train-00016-of-00053.parquet",
+      "size": 122011285
+    },
+    {
+      "path": "data/train-00017-of-00053.parquet",
+      "size": 106033422
+    },
+    {
+      "path": "data/train-00018-of-00053.parquet",
+      "size": 113506847
+    },
+    {
+      "path": "data/train-00019-of-00053.parquet",
+      "size": 128321677
+    },
+    {
+      "path": "data/train-00020-of-00053.parquet",
+      "size": 116657509
+    },
+    {
+      "path": "data/train-00021-of-00053.parquet",
+      "size": 146639214
+    },
+    {
+      "path": "data/train-00022-of-00053.parquet",
+      "size": 153020757
+    },
+    {
+      "path": "data/train-00023-of-00053.parquet",
+      "size": 96241833
+    },
+    {
+      "path": "data/train-00024-of-00053.parquet",
+      "size": 97876781
+    },
+    {
+      "path": "data/train-00025-of-00053.parquet",
+      "size": 92287745
+    },
+    {
+      "path": "data/train-00026-of-00053.parquet",
+      "size": 117224700
+    },
+    {
+      "path": "data/train-00027-of-00053.parquet",
+      "size": 117201858
+    },
+    {
+      "path": "data/train-00028-of-00053.parquet",
+      "size": 102974812
+    },
+    {
+      "path": "data/train-00029-of-00053.parquet",
+      "size": 98476606
+    },
+    {
+      "path": "data/train-00030-of-00053.parquet",
+      "size": 94385031
+    },
+    {
+      "path": "data/train-00031-of-00053.parquet",
+      "size": 110711531
+    },
+    {
+      "path": "data/train-00032-of-00053.parquet",
+      "size": 80333413
+    },
+    {
+      "path": "data/train-00033-of-00053.parquet",
+      "size": 109401948
+    },
+    {
+      "path": "data/train-00034-of-00053.parquet",
+      "size": 124865545
+    },
+    {
+      "path": "data/train-00035-of-00053.parquet",
+      "size": 128803486
+    },
+    {
+      "path": "data/train-00036-of-00053.parquet",
+      "size": 113656767
+    },
+    {
+      "path": "data/train-00037-of-00053.parquet",
+      "size": 101207699
+    },
+    {
+      "path": "data/train-00038-of-00053.parquet",
+      "size": 109098063
+    },
+    {
+      "path": "data/train-00039-of-00053.parquet",
+      "size": 113019093
+    },
+    {
+      "path": "data/train-00040-of-00053.parquet",
+      "size": 100223303
+    },
+    {
+      "path": "data/train-00041-of-00053.parquet",
+      "size": 113763367
+    },
+    {
+      "path": "data/train-00042-of-00053.parquet",
+      "size": 273394683
+    },
+    {
+      "path": "data/train-00043-of-00053.parquet",
+      "size": 384034439
+    },
+    {
+      "path": "data/train-00044-of-00053.parquet",
+      "size": 340035104
+    },
+    {
+      "path": "data/train-00045-of-00053.parquet",
+      "size": 295986029
+    },
+    {
+      "path": "data/train-00046-of-00053.parquet",
+      "size": 303839127
+    },
+    {
+      "path": "data/train-00047-of-00053.parquet",
+      "size": 331676959
+    },
+    {
+      "path": "data/train-00048-of-00053.parquet",
+      "size": 328370077
+    },
+    {
+      "path": "data/train-00049-of-00053.parquet",
+      "size": 293125492
+    },
+    {
+      "path": "data/train-00050-of-00053.parquet",
+      "size": 306308013
+    },
+    {
+      "path": "data/train-00051-of-00053.parquet",
+      "size": 291688774
+    },
+    {
+      "path": "data/train-00052-of-00053.parquet",
+      "size": 296599444
+    },
+    {
+      "path": "data/val-00000-of-00009.parquet",
+      "size": 104259138
+    },
+    {
+      "path": "data/val-00001-of-00009.parquet",
+      "size": 113375078
+    },
+    {
+      "path": "data/val-00002-of-00009.parquet",
+      "size": 114467696
+    },
+    {
+      "path": "data/val-00003-of-00009.parquet",
+      "size": 113892908
+    },
+    {
+      "path": "data/val-00004-of-00009.parquet",
+      "size": 118803331
+    },
+    {
+      "path": "data/val-00005-of-00009.parquet",
+      "size": 91831104
+    },
+    {
+      "path": "data/val-00006-of-00009.parquet",
+      "size": 109662861
+    },
+    {
+      "path": "data/val-00007-of-00009.parquet",
+      "size": 273969440
+    },
+    {
+      "path": "data/val-00008-of-00009.parquet",
+      "size": 309057123
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+datasets==5.1.0
+huggingface-hub==2.4.0
+mlx==0.32.4
+mlx-vlm==0.7.11
+numpy==2.4.6
+Pillow==13.0.0
+pyarrow==26.0.0
+rapidfuzz==3.14.6
+thefuzz==0.22.1
+tokenizers==0.23.3
+transformers==5.22.1

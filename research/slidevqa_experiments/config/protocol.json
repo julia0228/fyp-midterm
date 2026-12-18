@@ -1,0 +1,76 @@
+{
+  "status": "locked_after_development_pilot",
+  "protocol_id": "slidevqa_full_test_explicit_pages_v2_1",
+  "locked_date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "test_scope": "full_official_test",
+  "test_qa_count": 2215,
+  "test_deck_count": 400,
+  "inference_worker": "run_labeled.py",
+  "retrieve_k": 4,
+  "settings": {
+    "model": {
+      "model_id": "mlx-community/Qwen3-VL-4B-Instruct-4bit",
+      "revision": "2fd8dacbdb8f1e54b8c005f081ec5bf79c56376b",
+      "versions": {
+        "mlx-vlm": "0.7.11",
+        "mlx": "0.32.4",
+        "transformers": "5.22.1",
+        "huggingface-hub": "2.4.0"
+      }
+    },
+    "dataset_revision": "e780ea258d734958befbfaed19fa059584642ca8",
+    "image_max_edge": 768,
+    "image_resize": "Pillow LANCZOS, preserve aspect ratio, no upscaling; no pages silently omitted",
+    "temperature": 0.0,
+    "max_tokens": 256,
+    "total_token_limit": 16384,
+    "timeout_seconds": 180,
+    "retries": 0,
+    "concurrency": 1,
+    "prompt": "Answer the question using the supplied slide images. Each image is preceded by its ORIGINAL_PAGE_ID marker. For evidence_pages, use those marker IDs, not image positions or page numbers printed inside slides. The supplied original page IDs are: {pages}. Return only one JSON object with exactly two fields: \"answer\" (a short string, no explanation) and \"evidence_pages\" (an array of original 1-based page numbers that support the answer).\nQuestion: ",
+    "page_binding": "Original page-ID text immediately before each corresponding image; marker IDs and source order retained",
+    "parser": "Strict JSON only. Distinct integer evidence IDs 1..20; out-of-input claims retained as semantic errors, not repaired; malformed output counted as parse failure.",
+    "versions": {
+      "mlx": "0.32.4",
+      "mlx-vlm": "0.7.11",
+      "transformers": "5.22.1",
+      "tokenizers": "0.23.3",
+      "huggingface-hub": "2.4.0",
+      "Pillow": "13.0.0",
+      "numpy": "2.4.6"
+    },
+    "memory_measurement": "MLX allocator peak during generation; excludes some process/system memory",
+    "session_isolation": "Fresh model process per QA; no cross-question history; model load included in item end-to-end latency"
+  },
+  "run_names": {
+    "RetrieveK": "test_retrieve4_edge768_labels_v2",
+    "Full20": "test_full20_edge768_labels_v2"
+  },
+  "execution_order": [
+    "test OCR/index",
+    "RetrieveK full official test",
+    "Full20 full official test",
+    "paired statistics and case bundle"
+  ],
+  "statistics_seed": 20261202,
+  "bootstrap_replicates": 2000,
+  "test_annotations_sha256": "889531a1f74ccd51c70e82e991879340aa5a750ee3422c66d31602208982c5c3",
+  "failure_policy": "All execution failures count zero on the fixed target denominator; preserve raw output and status; zero automatic prediction retries. Uncommitted prior attempts become interrupted failures on explicit resume.",
+  "cost_policy": "Record worker end-to-end and generation latency, tokens and MLX peak; report OCR/index and integrity-check setup separately, with cold/reused and per-deck amortization clearly stated.",
+  "upstream_evaluate_sha256": "604be8d606ec46664e36810b43cdb497880043a39c57a687a819abc30660acbb",
+  "code_files": [
+    "run_labeled.py",
+    "formal_eval.py",
+    "run_formal_pipeline.py",
+    "retrieve.py",
+    "vision_ocr.swift",
+    "bin/vision_ocr",
+    "prepare.py",
+    "score.py",
+    "summarize_run.py",
+    "paired_statistics.py",
+    "build_cases.py",
+    "vendor/SlideVQA-main/evaluate.py"
+  ]
+}

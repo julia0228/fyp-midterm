@@ -1,0 +1,22 @@
+{
+  "dataset_id": "tyrionhuu/PPTBench-Detection",
+  "revision": "996f3a1c39fe7a3a92c61b72ea03130f3be6129b",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 2461
+    },
+    {
+      "path": "README.md",
+      "bytes": 663
+    },
+    {
+      "path": "data/train-00000-of-00002.parquet",
+      "bytes": 335012721
+    },
+    {
+      "path": "data/train-00001-of-00002.parquet",
+      "bytes": 310273784
+    }
+  ]
+}

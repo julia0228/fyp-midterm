@@ -1,0 +1,18 @@
+{
+  "dataset_id": "tyrionhuu/PPTBench-Understanding",
+  "revision": "e174181328947ee78cc59a3b76e92ec9ec17fbed",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 2461
+    },
+    {
+      "path": "README.md",
+      "bytes": 1436
+    },
+    {
+      "path": "data/train-00000-of-00001.parquet",
+      "bytes": 381550842
+    }
+  ]
+}
